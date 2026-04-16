@@ -12,7 +12,7 @@ php_version_dot=$(php -r "\$v=explode('.', PHP_VERSION ); echo implode('.', arra
 php_version="${php_version_dot//./}"
 
 xdebug_conf_path="$(brew --prefix)/etc/php/$php_version_dot/conf.d"
-xdebug_conf_file="ext-10-xdebug.ini"
+xdebug_conf_file="20-xdebug.ini"
 xdebug_conf=${xdebug_conf_path}/${xdebug_conf_file}
 extension_dir=$(php -r "echo PEAR_EXTENSION_DIR;")
 
